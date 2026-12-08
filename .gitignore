@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# deps / build
+node_modules/
+dist/
+coverage/
+
+# logs & runtime data (decision/trade logs, paper P&L state)
+data/
+logs/
+*.log
+
+# editor/os
+.DS_Store
+.vscode/
+.idea/
+
+# skills metadata (keep the skill content, ignore any local cache dirs if generated)
+.agents/
+
+# local Kiro CLI tooling/skills (not part of the project itself)
+.kiro/

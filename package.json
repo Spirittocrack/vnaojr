@@ -1,0 +1,37 @@
+{
+  "name": "xauusdt-paper-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paper-trading bot for XAUUSDT: Jev probabilistic signal -> deterministic rule/risk layer -> Binance Futures testnet execution.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "dashboard": "tsx src/logging/dashboard.ts",
+    "dashboard:web": "tsx src/logging/webDashboard.ts",
+    "backtest": "tsx src/backtest/runBacktest.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@typesafe-ai/sdk": "0.6.0",
+    "dotenv": "16.4.5",
+    "zod": "3.23.8",
+    "ws": "8.21.3"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.15",
+    "@types/ws": "8.5.12",
+    "tsx": "4.19.1",
+    "typescript": "5.5.4",
+    "vitest": "2.1.9",
+    "@typescript-eslint/eslint-plugin": "8.5.0",
+    "@typescript-eslint/parser": "8.5.0",
+    "eslint": "9.39.5"
+  }
+}
